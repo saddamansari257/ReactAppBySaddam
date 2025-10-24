@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/saddamansari257/ReactAppBySaddam/static/css/main.fa56e94a.css",
+    "main.js": "/saddamansari257/ReactAppBySaddam/static/js/main.94444eed.js",
+    "index.html": "/saddamansari257/ReactAppBySaddam/index.html",
+    "main.fa56e94a.css.map": "/saddamansari257/ReactAppBySaddam/static/css/main.fa56e94a.css.map",
+    "main.94444eed.js.map": "/saddamansari257/ReactAppBySaddam/static/js/main.94444eed.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fa56e94a.css",
+    "static/js/main.94444eed.js"
+  ]
+}
