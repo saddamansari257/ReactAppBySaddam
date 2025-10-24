@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/ReactAppBySaddam/static/css/main.fa56e94a.css",
-    "main.js": "/ReactAppBySaddam/static/js/main.94444eed.js",
+    "main.js": "/ReactAppBySaddam/static/js/main.70eb3742.js",
     "index.html": "/ReactAppBySaddam/index.html",
     "main.fa56e94a.css.map": "/ReactAppBySaddam/static/css/main.fa56e94a.css.map",
-    "main.94444eed.js.map": "/ReactAppBySaddam/static/js/main.94444eed.js.map"
+    "main.70eb3742.js.map": "/ReactAppBySaddam/static/js/main.70eb3742.js.map"
   },
   "entrypoints": [
     "static/css/main.fa56e94a.css",
-    "static/js/main.94444eed.js"
+    "static/js/main.70eb3742.js"
   ]
 }
